@@ -1,6 +1,6 @@
 vectors/pchain-avalanchego.json contains byte strings copied unchanged from
-the serialization tests of avalanchego v1.15.3 (vms/platformvm/platform,
-commit 983815fd993acf846a27749b598f0fea4d876a75), which is distributed under
+the serialization tests of avalanchego v1.15.4 (vms/platformvm/platform,
+commit bcbf7be7a1f63cae85954a6e8ede1c52b2a8dfbb), which is distributed under
 the following license:
 
 BSD 3-Clause License

@@ -1,5 +1,5 @@
 //! Signing against avalanchego's own vectors (utils/crypto/secp256k1,
-//! v1.15.3): its first test key must give the same address, public key and
+//! v1.15.4): its first test key must give the same address, public key and
 //! signatures, byte for byte.
 
 use avax_tx::codec;

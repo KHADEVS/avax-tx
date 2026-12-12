@@ -1,7 +1,7 @@
 {
  "source": "https://github.com/ava-labs/avalanchego",
- "tag": "v1.15.3",
- "commit": "983815fd993acf846a27749b598f0fea4d876a75",
+ "tag": "v1.15.4",
+ "commit": "bcbf7be7a1f63cae85954a6e8ede1c52b2a8dfbb",
  "path": "vms/platformvm/platform",
  "license": "BSD-3-Clause (see vectors/NOTICE)",
  "vectors": [

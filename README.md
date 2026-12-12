@@ -25,8 +25,8 @@ avalanchego (not from avalanche-rs) and tested against it.
 
 | Check | What it proves |
 |-------|----------------|
-| [avalanchego's own vectors](vectors/pchain-avalanchego.json): 29 byte strings from the P-Chain serialization tests of v1.15.3, extracted by [a script](tools/extract_vectors.py) | Each decodes, has the type ID its bytes name, and encodes back to the same bytes. Every truncation of each is rejected. |
-| [78 real Mainnet blocks](vectors/mainnet-blocks.jsonl), fetched by [a script](tools/fetch_blocks.py) as raw bytes and as the node's own JSON | Each decodes and encodes back to the same bytes, and written out as avalanchego writes JSON, it equals the node's JSON field for field, including transaction and block IDs recomputed here. |
+| [avalanchego's own vectors](vectors/pchain-avalanchego.json): 29 byte strings from the P-Chain serialization tests of v1.15.4, extracted by [a script](tools/extract_vectors.py) | Each decodes, has the type ID its bytes name, and encodes back to the same bytes. Every truncation of each is rejected. |
+| [91 real Mainnet blocks](vectors/mainnet-blocks.jsonl), fetched by [a script](tools/fetch_blocks.py) as raw bytes and as the node's own JSON | Each decodes and encodes back to the same bytes, and written out as avalanchego writes JSON, it equals the node's JSON field for field, including transaction and block IDs recomputed here. |
 | avalanchego's secp256k1 test vectors | The same address, public key and signatures, byte for byte (RFC 6979 nonces, low-S). High-S signatures and recovery IDs other than 0 and 1 are rejected, as avalanchego does. |
 
 Coverage by type (the Mainnet column counts transactions decoded and compared
@@ -55,12 +55,12 @@ with the node):
 | 38 | IncreaseL1ValidatorBalance | 1 | yes |
 | 39 | DisableL1Validator | 1 | yes |
 | 40 | AddAutoRenewedValidator | 1 | yes |
-| 41 | SetAutoRenewedValidatorConfig | 1 | |
-| 42 | RewardAutoRenewedValidator | 1 | |
+| 41 | SetAutoRenewedValidatorConfig | 1 | yes |
+| 42 | RewardAutoRenewedValidator | 1 | yes |
 
 Blocks: Apricot proposal, abort, commit, standard and atomic (types 0 to 4)
-from Mainnet; Banff proposal, commit and standard (29, 31, 32) from both;
-Banff abort (30) from the vectors.
+from Mainnet; Banff proposal, abort, commit and standard (29 to 32) from
+both.
 
 ## Use
 
